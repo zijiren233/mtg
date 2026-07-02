@@ -1,6 +1,6 @@
 module github.com/9seconds/mtg/v2
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/OneOfOne/xxhash v1.2.8
@@ -22,9 +22,9 @@ require (
 	github.com/stretchr/objx v0.5.0 // indirect
 	github.com/stretchr/testify v1.8.2
 	github.com/tylertreat/BoomFilters v0.0.0-20210315201527-1a82519a3e43
-	golang.org/x/crypto v0.22.0
-	golang.org/x/net v0.22.0 // indirect
-	golang.org/x/sys v0.19.0
+	golang.org/x/crypto v0.51.0
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0
 	google.golang.org/protobuf v1.33.0 // indirect
 )
 
